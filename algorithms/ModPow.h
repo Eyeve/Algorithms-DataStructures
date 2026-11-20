@@ -1,7 +1,5 @@
 #pragma once
 
-#include <bits/stdc++.h>
-
 #define ll long long
 
 ll ModPow(ll a, ll b, ll mod)

@@ -21,6 +21,8 @@ FetchContent_MakeAvailable(
 # Tests
 add_executable(${PROJECT_NAME}-test
         tests.cpp
+        algorithms/Div.h
+        algorithms/SieveOfEratosthenes.h
 )
 
 target_include_directories(${PROJECT_NAME}-test
